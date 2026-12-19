@@ -1,6 +1,11 @@
-Kanagawa Dragon for Roblox Studio
+kanagawa dragon for roblox studio
 
-A faithful port of the Kanagawa Dragon Neovim color scheme for the Roblox Studio Script Editor. Designed to bring Kanagawa Dragon's muted dark palette to Roblox Studio development.
+a faithful port of the kanagawa dragon neovim color scheme for the roblox studio script editor. designed to bring kanagawa dragon's muted dark palette to roblox studio development.
 
-Credits:
-• Original Neovim color scheme by rebelot/kanagawa.nvim.
+installation
+
+put it into a server script inside workspace, and save it as a local plugin to use at any time. any changes or updates will be pushed out to this repository.
+
+credits
+
+• original neovim color scheme by rebelot/kanagawa.nvim
